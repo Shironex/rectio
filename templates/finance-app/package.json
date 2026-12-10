@@ -18,7 +18,7 @@
     "@rectio/motion": "workspace:*",
     "@rectio/tokens": "workspace:*",
     "@rectio/ui": "workspace:*",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
