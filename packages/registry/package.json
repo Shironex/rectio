@@ -42,7 +42,7 @@
     "@rectio/motion": "workspace:*",
     "@rectio/tokens": "workspace:*",
     "@rectio/ui": "workspace:*",
-    "@types/node": "^22.20.5",
-    "vitest": "^5.1.0"
+    "@types/node": "^22.20.7",
+    "vitest": "^5.1.2"
   }
 }
