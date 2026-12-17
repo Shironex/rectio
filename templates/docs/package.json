@@ -19,11 +19,11 @@
     "@rectio/motion": "workspace:*",
     "@rectio/tokens": "workspace:*",
     "@rectio/ui": "workspace:*",
-    "next": "16.4.6",
+    "next": "16.5.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "remark-gfm": "^4.0.1",
-    "shiki": "^4.6.0",
+    "shiki": "^4.6.1",
     "unist-util-visit": "^5.2.0",
     "yaml": "^2.9.1"
   },
