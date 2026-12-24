@@ -55,7 +55,7 @@ jobs:
       - run: pnpm turbo run build test --filter=@rectio/cli
       - name: Create the Version Packages pull request or publish to npm
         id: changesets
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           version-script: pnpm exec changeset version
           publish-script: pnpm exec changeset publish
