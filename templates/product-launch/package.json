@@ -13,13 +13,13 @@
     "shoot": "node scripts/shoot.ts"
   },
   "dependencies": {
-    "@base-ui/react": "^1.9.0",
+    "@base-ui/react": "^1.10.0",
     "@phosphor-icons/react": "^2.1.10",
     "@rectio/blocks": "workspace:*",
     "@rectio/motion": "workspace:*",
     "@rectio/tokens": "workspace:*",
     "@rectio/ui": "workspace:*",
-    "next": "16.4.6",
+    "next": "16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
